@@ -1,0 +1,6 @@
+{
+  "name": "EquiLens Audit Engine",
+  "description": "High-precision AI bias auditor for detecting historical discrimination in decision-making systems and datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
